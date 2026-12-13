@@ -4,7 +4,7 @@ from django.utils import timezone
 from django.db import transaction
 import calendar
 
-
+#payment create serializer
 class PaymentSerializer(serializers.ModelSerializer):
     name = serializers.CharField(
         source="member.name",
